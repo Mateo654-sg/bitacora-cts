@@ -1,689 +1,738 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>La Selección — Historieta CTS</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Quién decide quién consigue el trabajo? Bitácora CTS de Mateo Rico</title>
+<meta name="description" content="Bitácora de Ciencia, Tecnología y Sociedad sobre inteligencia artificial en la selección laboral: sesgos, privacidad, transparencia y regulación. Incluye la historieta «La Selección».">
+<meta property="og:title" content="¿Quién decide quién consigue el trabajo?">
+<meta property="og:description" content="Bitácora CTS sobre inteligencia artificial en la selección laboral, de Mateo Rico.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='8' y='30' width='84' height='16' fill='%2320232B'/><rect x='8' y='56' width='56' height='16' fill='%23FFE15A'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,400;0,700;1,400&display=swap">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<script>
+  (function(){try{var t=localStorage.getItem('cts-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
 <style>
-:root {
-  --bg: #FFF8E7;
-  --panel-bg: #FFFDF5;
-  --border: #0D0D0D;
-  --caption-bg: #FFE033;
-  --caption-fg: #0D0D0D;
-  --speech-bg: #FFFFFF;
-  --sfx-1: #E02828;
-  --sfx-2: #1C4FC0;
-  --sfx-3: #1A7A1A;
-  --villain: #C01010;
-  --villain-bg: #FFE8E8;
-  --hero-bg: #E8F0FF;
-  --green-bg: #E8F5E8;
-  --yellow-bg: #FFFBDC;
-  --fg: #0D0D0D;
-  --fg-muted: #3A3A3A;
-  --halftone: rgba(0,0,0,0.055);
-  --ui-bg: rgba(255,248,231,0.92);
-  --ui-border: #0D0D0D;
-  color-scheme: light;
+:root{
+  --paper:#F2F3EE; --sheet:#FBFBF8; --ink:#20232B; --graphite:#575C68; --rule:#CDD0C7;
+  --mark:#FFE15A; --mark-soft:rgba(255,225,90,.55); --stamp:#B8322A; --focus:#2F5BD3;
+  --head:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Newsreader",Georgia,"Times New Roman",serif;
+  --side:17.5rem;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #1A1714; --panel-bg: #211E1A; --border: #E0D8C8;
-    --caption-bg: #8A7200; --caption-fg: #FFF8DC;
-    --speech-bg: #2A2620; --sfx-1: #FF5252; --sfx-2: #6B9FFF; --sfx-3: #52C852;
-    --villain-bg: #2D1515; --hero-bg: #151D30; --green-bg: #152015; --yellow-bg: #201C00;
-    --fg: #EAE5DA; --fg-muted: #B0A898; --halftone: rgba(255,255,255,0.04);
-    --ui-bg: rgba(26,23,20,0.92);
-    color-scheme: dark;
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#16181D; --sheet:#1E2128; --ink:#E6E7E2; --graphite:#A3A7B0; --rule:#353943;
+    --mark:#E9CC45; --mark-soft:rgba(233,204,69,.26); --stamp:#EC6A5E; --focus:#8EA8FF;
+    color-scheme:dark;
   }
 }
-:root[data-theme="dark"] {
-  --bg: #1A1714; --panel-bg: #211E1A; --border: #E0D8C8;
-  --caption-bg: #8A7200; --caption-fg: #FFF8DC;
-  --speech-bg: #2A2620; --sfx-1: #FF5252; --sfx-2: #6B9FFF; --sfx-3: #52C852;
-  --villain-bg: #2D1515; --hero-bg: #151D30; --green-bg: #152015; --yellow-bg: #201C00;
-  --fg: #EAE5DA; --fg-muted: #B0A898; --halftone: rgba(255,255,255,0.04);
-  --ui-bg: rgba(26,23,20,0.92);
-  color-scheme: dark;
+:root[data-theme="dark"]{
+  --paper:#16181D; --sheet:#1E2128; --ink:#E6E7E2; --graphite:#A3A7B0; --rule:#353943;
+  --mark:#E9CC45; --mark-soft:rgba(233,204,69,.26); --stamp:#EC6A5E; --focus:#8EA8FF;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+html,body{height:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65;
+  font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,iframe{max-width:100%}
+a{color:inherit;text-decoration-color:var(--graphite);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.5rem 1rem;z-index:50}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- Índice lateral ---------- */
+.index{position:fixed;top:0;bottom:0;left:0;width:var(--side);padding:calc(env(safe-area-inset-top,0px) + 2rem) 1.5rem 1.5rem calc(env(safe-area-inset-left,0px) + 1.75rem);
+  border-right:1px solid var(--rule);background:var(--paper);display:flex;flex-direction:column;gap:1.5rem;overflow-y:auto;z-index:20}
+.brand{font-family:var(--head);font-weight:800;font-stretch:112%;font-size:1.05rem;line-height:1.2;text-decoration:none;letter-spacing:-.01em}
+.brand small{display:block;font-weight:500;font-stretch:100%;font-size:.85rem;color:var(--graphite);margin-top:.2rem;letter-spacing:0}
+.index ol{list-style:none;margin:0;padding:0;font-family:var(--head);font-size:.92rem}
+.index li a{display:grid;grid-template-columns:1.9rem 1fr;gap:.25rem;padding:.38rem .5rem .38rem 0;text-decoration:none;color:var(--graphite);border-left:3px solid transparent;padding-left:.6rem;margin-left:-.6rem;line-height:1.3}
+.index li a:hover{color:var(--ink)}
+.index li a[aria-current="true"]{color:var(--ink);font-weight:700;border-left-color:var(--ink)}
+.ix-n{font-variant-numeric:tabular-nums;font-weight:600}
+.meter{height:3px;background:var(--rule);border-radius:2px;overflow:hidden}
+.meter span{display:block;height:100%;width:100%;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+.meter-label{font-family:var(--head);font-size:.8rem;color:var(--graphite);margin:.4rem 0 0}
+.index-foot{margin-top:auto;display:flex;flex-direction:column;gap:.75rem}
+.theme-btn{font-family:var(--head);font-size:.85rem;font-weight:600;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:.4rem .9rem;cursor:pointer;align-self:flex-start}
+.theme-btn:hover{background:var(--ink);color:var(--paper)}
+
+/* ---------- Barra móvil ---------- */
+.topbar{display:none}
+@media (max-width:1023px){
+  .index{transform:translateX(-102%);transition:transform .25s ease;width:min(20rem,86vw);box-shadow:none}
+  .index.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+  .topbar{display:flex;position:sticky;top:0;z-index:15;align-items:center;justify-content:space-between;gap:1rem;
+    padding:calc(env(safe-area-inset-top,0px) + .6rem) calc(env(safe-area-inset-right,0px) + 1rem) .6rem calc(env(safe-area-inset-left,0px) + 1rem);
+    background:var(--paper);border-bottom:1px solid var(--rule)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--paper)}
+  .topbar .brand{font-size:.95rem}
+  .menu-btn{font-family:var(--head);font-weight:700;font-size:.9rem;background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:.45rem 1rem;cursor:pointer}
+  .topbar .meter{position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:0}
+}
+@media (prefers-reduced-motion:reduce){.index{transition:none}html{scroll-behavior:auto}}
+
+/* ---------- Contenido ---------- */
+.page{margin-left:var(--side)}
+@media (max-width:1023px){.page{margin-left:0}}
+.col{max-width:44rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+
+/* Hero: la pregunta tachada que se revela */
+.hero{min-height:min(92vh,56rem);display:flex;flex-direction:column;justify-content:center;padding:4rem 0 3rem;border-bottom:1px solid var(--rule)}
+.hero-kicker{font-family:var(--head);font-size:1rem;color:var(--graphite);margin:0 0 1.75rem;max-width:34rem}
+.hero h1{font-family:var(--head);font-weight:850;font-stretch:118%;font-size:clamp(2.5rem,7.2vw,5.4rem);line-height:.98;letter-spacing:-.025em;margin:0 0 2rem;max-width:12ch}
+.hero h1 .r{position:relative;display:inline-block;white-space:nowrap}
+.hero h1 .r::after{content:"";position:absolute;left:-.04em;right:-.04em;top:.1em;bottom:.02em;background:var(--ink);transform-origin:right center;
+  animation:lift .55s cubic-bezier(.7,0,.2,1) forwards;animation-delay:calc(.45s + var(--i) * .16s)}
+@keyframes lift{to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.hero h1 .r::after{display:none}}
+.hero-title{font-family:var(--body);font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.35;margin:0 0 2.25rem;max-width:32rem}
+.hero-title mark{background:linear-gradient(transparent 55%,var(--mark-soft) 55%);color:inherit;padding:0 .05em}
+.facts{display:flex;flex-wrap:wrap;gap:1rem 2.25rem;margin:0 0 2.5rem;font-family:var(--head);font-size:.92rem;max-width:38rem}
+.facts dt{color:var(--graphite);font-weight:500}
+.facts dd{margin:.1rem 0 0;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;font-family:var(--head);font-weight:700;font-size:1rem;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:.7rem 1.35rem;line-height:1.2}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:transparent;color:var(--ink)}
+.btn:not(.btn-solid):hover{background:var(--ink);color:var(--paper)}
+
+/* Secciones */
+.section-block{padding:4.5rem 0 1rem;border-bottom:1px solid var(--rule)}
+.section-block:last-of-type{border-bottom:0}
+.s-head{margin-bottom:1.75rem}
+.s-num{display:block;font-family:var(--head);font-weight:700;font-size:.95rem;color:var(--graphite);font-variant-numeric:tabular-nums;margin-bottom:.5rem}
+.s-head h2{font-family:var(--head);font-weight:800;font-stretch:110%;font-size:clamp(1.75rem,3.6vw,2.45rem);line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h3{font-family:var(--head);font-weight:700;font-size:1.3rem;line-height:1.25;margin:2.5rem 0 .75rem;letter-spacing:-.005em;text-wrap:balance}
+h4{font-family:var(--head);font-weight:650;font-size:1.06rem;margin:1.75rem 0 .4rem}
+p{margin:0 0 1.1rem}
+.lead{font-size:1.2rem;line-height:1.55}
+strong{font-weight:650;background:linear-gradient(transparent 62%,var(--mark-soft) 62%)}
+em{font-style:italic}
+.body-list{padding-left:1.25rem;margin:.75rem 0 1.25rem}
+.body-list li{margin-bottom:.5rem}
+.body-list li::marker{color:var(--graphite)}
+
+.pull{margin:2.25rem 0;padding:0 0 0 1.5rem;border-left:3px solid var(--ink)}
+.pull p{font-size:1.45rem;line-height:1.38;font-style:italic;margin:0 0 .75rem}
+.pull cite,.callout cite{display:block;font-family:var(--head);font-style:normal;font-size:.88rem;color:var(--graphite)}
+.callout{margin:1.5rem 0 2rem;padding:1.5rem 1.6rem;background:var(--sheet);border:1.5px solid var(--ink);border-radius:4px}
+.callout p{font-size:1.2rem;line-height:1.5;margin:0 0 .5rem}
+.callout p:last-child{margin-bottom:0}
+.warn-box{margin:1.5rem 0;padding:1.1rem 1.4rem;background:var(--sheet);border-left:6px solid var(--stamp);border-radius:0 4px 4px 0}
+.warn-box p{margin:0}
+
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 2rem;margin:1.5rem 0 2rem}
+.stat-tile{border-top:2px solid var(--ink);padding-top:.75rem;display:flex;flex-direction:column;gap:.35rem}
+.stat-tile .num{font-family:var(--head);font-weight:850;font-stretch:115%;font-size:clamp(2.2rem,5vw,3rem);line-height:1;letter-spacing:-.02em}
+.stat-tile .label{font-family:var(--head);font-size:.9rem;line-height:1.4;color:var(--graphite)}
+
+/* Tabla de actores */
+.filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0 1rem}
+.chip{font-family:var(--head);font-size:.85rem;font-weight:600;color:var(--ink);background:transparent;border:1.5px solid var(--rule);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.table-wrap{overflow-x:auto;margin:0 0 1.5rem;border-top:2px solid var(--ink)}
+.actor-table{width:100%;border-collapse:collapse;font-family:var(--head);font-size:.92rem;min-width:32rem}
+.actor-table th{text-align:left;font-weight:600;color:var(--graphite);padding:.7rem .75rem .7rem 0;border-bottom:1px solid var(--rule)}
+.actor-table td{padding:.8rem .75rem .8rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.actor-table td:first-child{font-weight:700}
+.actor-table tr.dim{opacity:.22}
+.pill{display:inline-block;font-size:.8rem;font-weight:700;border-radius:999px;padding:.15rem .6rem;white-space:nowrap;border:1.5px solid currentColor}
+.pill-pro{color:var(--stamp)}
+.pill-amb{color:var(--graphite)}
+.pill-crit{background:var(--mark);color:#20232B;border-color:var(--mark)}
+
+/* Línea de tiempo */
+.timeline{list-style:none;margin:1.5rem 0 3rem;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:3.6rem;top:.6rem;bottom:.6rem;width:2px;background:var(--rule)}
+.timeline li{display:grid;grid-template-columns:3.6rem 1fr;gap:1.5rem;position:relative;padding:.35rem 0}
+.timeline li::after{content:"";position:absolute;left:calc(3.6rem - 5px);top:.95rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.timeline li:last-child::after{background:var(--mark);border-color:var(--ink)}
+.tl-year{font-family:var(--head);font-weight:800;font-stretch:112%;font-size:1.05rem;padding-top:.2rem;font-variant-numeric:tabular-nums}
+.timeline p{margin:0;padding-left:.5rem;font-size:1.02rem}
+
+/* Casos */
+.case-card{margin:1.75rem 0;padding:1.6rem 1.6rem .6rem;background:var(--sheet);border:1px solid var(--rule);border-radius:6px}
+.case-tag{font-family:var(--head);font-size:.88rem;font-weight:600;color:var(--graphite);margin:0 0 .4rem}
+.case-card h3{margin-top:0}
+.case-verdict{margin:1.25rem 0 1rem;padding:.85rem 1rem;border:2px solid var(--stamp);color:var(--stamp);border-radius:4px;font-family:var(--head);font-weight:600;font-size:.95rem;line-height:1.45}
+
+/* Criterios y conclusiones */
+.criteria-list{list-style:none;margin:1.5rem 0;padding:0}
+.criteria-list li{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--rule)}
+.criteria-list li:last-child{border-bottom:1px solid var(--rule)}
+.crit-num{font-family:var(--head);font-weight:800;font-size:.95rem;background:var(--mark);color:#20232B;border-radius:4px;height:2rem;display:grid;place-items:center}
+.crit-body strong{background:none;font-family:var(--head);font-weight:700;font-size:1.08rem;display:block;margin-bottom:.25rem}
+.crit-body p{margin:0}
+.conclusion-item{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--rule)}
+.conc-marker{font-family:var(--body);font-style:italic;font-size:1.6rem;line-height:1.1;color:var(--graphite)}
+.conclusion-item p{margin:0}
+
+/* Historieta */
+.comic-frame{margin:1.5rem 0 1rem;border:3px solid var(--ink);border-radius:6px;overflow:hidden;background:#FFF8E7;aspect-ratio:4/3.1;max-height:82vh}
+.comic-frame iframe{display:block;width:100%;height:100%;border:0}
+.comic-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;font-family:var(--head);font-size:.9rem;color:var(--graphite)}
+@media (max-width:600px){.comic-frame{aspect-ratio:3/4.6}}
+
+/* Referencias */
+.ref-section h4{margin-top:2rem}
+.ref-list{list-style:none;margin:0;padding:0;font-size:.98rem;line-height:1.5}
+.ref-list li{padding-left:1.5rem;text-indent:-1.5rem;margin-bottom:.65rem;overflow-wrap:anywhere}
+
+.site-foot{padding:3rem 0 4rem;font-family:var(--head);font-size:.9rem;color:var(--graphite);border-top:1px solid var(--rule)}
+.site-foot p{margin:0 0 .35rem}
+.site-foot strong{background:none;color:var(--ink)}
+
+@media (max-width:520px){
+  body{font-size:1.06rem}
+  .stat-row{grid-template-columns:1fr 1fr;gap:1.25rem}
+  .timeline::before{left:3.1rem}.timeline li{grid-template-columns:3.1rem 1fr;gap:1.1rem}.timeline li::after{left:calc(3.1rem - 5px)}
+  .criteria-list li,.conclusion-item{grid-template-columns:2.4rem 1fr;gap:.75rem}
+  .case-card{padding:1.2rem 1.1rem .4rem}
 }
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-html, body {
-  height: 100%;
-  overflow: hidden;
-  background: var(--bg);
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
-  color: var(--fg);
-  touch-action: pan-y;
+@media print{
+  .index,.topbar,.filter,.comic-frame,.actions,.skip{display:none!important}
+  .page{margin:0}
+  body{background:#fff;color:#000;font-size:11pt}
+  .hero{min-height:0;padding:0 0 1.5rem}
+  .hero h1 .r::after{display:none}
+  .section-block{padding-top:1.5rem;break-inside:auto}
+  .case-card,.callout,.stat-tile,.timeline li,.criteria-list li{break-inside:avoid}
+  h2,h3,h4{break-after:avoid}
+  a{text-decoration:none}
 }
-
-/* ── Halftone ──────────────────────────────────────── */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: radial-gradient(circle, var(--halftone) 1.5px, transparent 1.5px);
-  background-size: 18px 18px;
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* ── Progress bar ──────────────────────────────────── */
-#progress-bar {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  height: 5px;
-  background: var(--border);
-  z-index: 100;
-  transform-origin: left;
-  transition: transform .35s ease;
-}
-
-/* ── Slides container ──────────────────────────────── */
-#slides {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-}
-
-.slide {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: max(48px, env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) max(64px, env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity .3s ease, transform .3s ease;
-  transform: translateX(60px);
-  overflow-y: auto;
-}
-.slide.active {
-  opacity: 1;
-  pointer-events: all;
-  transform: translateX(0);
-}
-.slide.exit {
-  opacity: 0;
-  transform: translateX(-60px);
-  transition: opacity .25s ease, transform .25s ease;
-}
-
-.slide-inner {
-  width: 100%;
-  max-width: 820px;
-}
-
-/* ── UI controls ───────────────────────────────────── */
-#controls {
-  position: fixed;
-  bottom: max(16px, env(safe-area-inset-bottom, 0px));
-  left: 0; right: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  z-index: 100;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-}
-
-.ctrl-btn {
-  background: var(--ui-bg);
-  border: 3px solid var(--border);
-  color: var(--fg);
-  font-family: 'Bangers', sans-serif;
-  font-size: 18px;
-  letter-spacing: .06em;
-  padding: 6px 20px;
-  border-radius: 3px;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  transition: transform .1s;
-  user-select: none;
-}
-.ctrl-btn:active { transform: scale(.96); }
-.ctrl-btn:disabled { opacity: .35; cursor: default; }
-
-#slide-counter {
-  background: var(--ui-bg);
-  border: 3px solid var(--border);
-  font-family: 'Bangers', sans-serif;
-  font-size: 16px;
-  letter-spacing: .08em;
-  padding: 6px 16px;
-  border-radius: 3px;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  min-width: 72px;
-  text-align: center;
-  color: var(--fg);
-}
-
-#fullscreen-btn {
-  background: var(--ui-bg);
-  border: 3px solid var(--border);
-  color: var(--fg);
-  font-size: 16px;
-  padding: 6px 12px;
-  border-radius: 3px;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  user-select: none;
-}
-
-/* ── Comic components ──────────────────────────────── */
-.splash-slide {
-  background: var(--sfx-1);
-  border: 5px solid var(--border);
-  border-radius: 4px;
-  padding: 40px 32px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.splash-slide::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(-45deg, transparent, transparent 12px, rgba(0,0,0,0.08) 12px, rgba(0,0,0,0.08) 14px);
-}
-.splash-inner { position: relative; z-index: 1; }
-.splash-tag { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,0.85); background: rgba(0,0,0,0.3); display: inline-block; padding: 4px 12px; border-radius: 2px; margin-bottom: 14px; font-weight: 700; }
-.splash-h1 { font-family: 'Bangers', sans-serif; font-size: clamp(56px, 14vw, 110px); color: #FFF; letter-spacing: .04em; text-shadow: 6px 6px 0 #000, -2px -2px 0 #000; line-height: 1; margin-bottom: 10px; }
-.splash-sub { font-family: 'Bangers', sans-serif; font-size: clamp(18px, 4vw, 30px); color: var(--caption-bg); letter-spacing: .06em; text-shadow: 2px 2px 0 #000; }
-.splash-credits { margin-top: 18px; color: rgba(255,255,255,0.7); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
-
-.chapter-banner {
-  display: flex; align-items: center; gap: 16px;
-  padding: 20px 28px; border: 5px solid var(--border); border-radius: 4px;
-  font-family: 'Bangers', sans-serif; font-size: clamp(28px, 7vw, 52px);
-  letter-spacing: .06em;
-}
-.ch-num { font-size: .5em; background: rgba(0,0,0,0.25); padding: 3px 12px; border-radius: 2px; flex-shrink: 0; }
-.ch1 { background: #E02828; color: #fff; }
-.ch2 { background: #1C4FC0; color: #fff; }
-.ch3 { background: #9B27AF; color: #fff; }
-.ch4 { background: #E67A00; color: #fff; }
-.ch5 { background: #1A7A1A; color: #fff; }
-
-.panels { display: grid; gap: 6px; }
-.p2 { grid-template-columns: 1fr 1fr; }
-.p3 { grid-template-columns: 1fr 1fr 1fr; }
-.p12 { grid-template-columns: 1fr 2fr; }
-.p21 { grid-template-columns: 2fr 1fr; }
-@media (max-width: 540px) { .p2,.p3,.p12,.p21 { grid-template-columns: 1fr; } }
-
-.panel {
-  background: var(--panel-bg); border: 4px solid var(--border); border-radius: 3px;
-  padding: 16px 14px; display: flex; flex-direction: column; gap: 10px; min-height: 120px;
-}
-.p-villain { background: var(--villain-bg); }
-.p-hero { background: var(--hero-bg); }
-.p-green { background: var(--green-bg); }
-.p-yellow { background: var(--yellow-bg); }
-.p-dark { background: #111; border-color: #555; }
-
-.caption { background: var(--caption-bg); color: var(--caption-fg); font-weight: 700; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; padding: 3px 9px; display: inline-block; border: 2px solid var(--border); border-radius: 2px; align-self: flex-start; }
-.c-blue { background: var(--sfx-2); color: #fff; }
-.c-red { background: var(--sfx-1); color: #fff; }
-.c-green { background: var(--sfx-3); color: #fff; }
-
-.char { font-size: 48px; line-height: 1; }
-.char-sm { font-size: 34px; }
-.char-lg { font-size: 68px; }
-.char-row { display: flex; align-items: flex-end; gap: 10px; }
-
-.speech { background: var(--speech-bg); border: 3px solid var(--border); border-radius: 16px; padding: 9px 13px; font-weight: 700; font-size: 13px; position: relative; color: var(--fg); max-width: 280px; }
-.speech::after { content: ''; position: absolute; bottom: -13px; left: 16px; border: 6px solid transparent; border-top-color: var(--border); }
-.speech::before { content: ''; position: absolute; bottom: -8px; left: 18px; border: 4px solid transparent; border-top-color: var(--speech-bg); z-index: 1; }
-.speech.r::after { left: auto; right: 16px; }
-.speech.r::before { left: auto; right: 18px; }
-.s-villain { background: #FFEEEE; border-color: var(--villain); color: #1A0000; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .s-villain { background: #2D1515; color: #FFD0D0; } }
-:root[data-theme="dark"] .s-villain { background: #2D1515; color: #FFD0D0; }
-
-.thought { background: var(--speech-bg); border: 3px solid var(--border); border-radius: 24px; padding: 9px 13px; font-weight: 700; font-size: 13px; font-style: italic; color: var(--fg-muted); max-width: 260px; position: relative; }
-.thought::after { content: '○ ○ ○'; position: absolute; bottom: -22px; left: 14px; font-size: 10px; color: var(--border); letter-spacing: 2px; }
-
-.sfx { font-family: 'Bangers', sans-serif; font-size: clamp(28px, 7vw, 52px); letter-spacing: .04em; line-height: 1; align-self: center; text-align: center; }
-.sx-red { color: var(--sfx-1); text-shadow: 3px 3px 0 #000; }
-.sx-blue { color: var(--sfx-2); text-shadow: 3px 3px 0 #000; }
-.sx-green { color: var(--sfx-3); text-shadow: 3px 3px 0 #000; }
-.sx-yellow { color: #C08000; text-shadow: 2px 2px 0 #000; }
-
-.narr { background: #0D0D0D; color: #FFE033; font-weight: 700; font-size: 13px; padding: 8px 12px; border-radius: 3px; }
-.narr-w { background: #0D0D0D; color: #fff; font-weight: 700; font-size: 12px; padding: 6px 10px; border-radius: 3px; }
-
-.data-box { border: 3px solid var(--border); border-radius: 4px; padding: 12px 14px; background: var(--panel-bg); }
-.data-num { font-family: 'Bangers', sans-serif; font-size: clamp(30px, 6vw, 48px); line-height: 1; }
-.data-lbl { font-size: 11px; font-weight: 700; color: var(--fg-muted); text-transform: uppercase; letter-spacing: .07em; }
-
-.bias-row { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 2px solid var(--border); }
-.bias-row:last-child { border-bottom: none; }
-.badge { font-family: 'Bangers', sans-serif; font-size: 11px; letter-spacing: .1em; padding: 3px 8px; border: 2px solid var(--border); border-radius: 2px; flex-shrink: 0; margin-top: 2px; }
-.bias-t { font-weight: 700; font-size: 14px; display: block; margin-bottom: 2px; }
-.bias-d { font-size: 12px; color: var(--fg-muted); }
-
-.law-card { border: 3px solid var(--border); border-radius: 4px; overflow: hidden; }
-.law-h { font-family: 'Bangers', sans-serif; font-size: 17px; letter-spacing: .05em; padding: 7px 12px; background: var(--border); color: var(--bg); }
-.law-b { padding: 10px 12px; font-size: 12px; line-height: 1.5; }
-
-.conc-row { display: flex; gap: 12px; align-items: flex-start; padding: 11px 0; border-bottom: 2px dashed var(--border); }
-.conc-row:last-child { border-bottom: none; }
-.conc-n { font-family: 'Bangers', sans-serif; font-size: 30px; color: var(--sfx-3); text-shadow: 2px 2px 0 var(--border); line-height: 1; flex-shrink: 0; width: 34px; }
-.conc-t { font-size: 13px; font-weight: 700; }
-.conc-s { font-size: 11px; color: var(--fg-muted); margin-top: 2px; }
-
-.end-panel {
-  background: var(--sfx-3); border: 5px solid var(--border); border-radius: 4px;
-  padding: 48px 28px; text-align: center; position: relative; overflow: hidden;
-}
-.end-panel::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, transparent, transparent 14px, rgba(0,0,0,0.06) 14px, rgba(0,0,0,0.06) 16px); }
-.end-inner { position: relative; z-index: 1; }
-.end-title { font-family: 'Bangers', sans-serif; font-size: clamp(64px, 18vw, 130px); color: #fff; text-shadow: 6px 6px 0 #000; letter-spacing: .08em; line-height: 1; }
-.end-emoji { font-size: 40px; margin-top: 16px; }
-.end-credits { margin-top: 20px; font-size: 11px; color: rgba(255,255,255,0.7); letter-spacing: .08em; font-weight: 700; text-transform: uppercase; }
-
-.vgap { margin-top: 10px; }
-.p { font-size: 13px; color: var(--fg-muted); }
-.bold { font-weight: 700; color: var(--fg); }
-.red { color: var(--sfx-1); }
-.blue { color: var(--sfx-2); }
-
-/* Fullscreen hide controls hint */
-:fullscreen #controls, :-webkit-full-screen #controls { opacity: 0; transition: opacity .5s; }
-:fullscreen:hover #controls, :-webkit-full-screen:hover #controls { opacity: 1; }
 </style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<!-- Progress -->
-<div id="progress-bar"></div>
-
-<!-- Controls -->
-<div id="controls">
-  <button class="ctrl-btn" id="prev-btn" onclick="go(-1)">◀ ATRÁS</button>
-  <div id="slide-counter">1 / 17</div>
-  <button class="ctrl-btn" id="next-btn" onclick="go(1)">SIGUIENTE ▶</button>
-  <button id="fullscreen-btn" onclick="toggleFS()" title="Pantalla completa">⛶</button>
+<div class="topbar">
+  <a class="brand" href="#top">Bitácora CTS</a>
+  <button class="menu-btn" type="button" aria-controls="indice" aria-expanded="false">Índice</button>
+  <div class="meter" aria-hidden="true"><span></span></div>
 </div>
 
-<!-- ══ SLIDES ══════════════════════════════════════════ -->
-<div id="slides">
+<nav class="index" id="indice" aria-label="Índice de la bitácora">
+  <a class="brand" href="#top">Bitácora CTS<small>IA en la selección laboral</small></a>
+  <div>
+    <div class="meter" aria-hidden="true"><span></span></div>
+    <p class="meter-label" id="meter-label">Leído: 0%</p>
+  </div>
+  <ol>
+<li><a href="#s-postura"><span class="ix-n">00</span><span>Postura de la bitácora</span></a></li>
+<li><a href="#s-proposito"><span class="ix-n">01</span><span>Propósito y pregunta</span></a></li>
+<li><a href="#s-marco"><span class="ix-n">02</span><span>Marco teórico CTS</span></a></li>
+<li><a href="#s-arte"><span class="ix-n">03</span><span>Estado del arte</span></a></li>
+<li><a href="#s-contro"><span class="ix-n">04</span><span>Controversia sociotécnica</span></a></li>
+<li><a href="#s-casos"><span class="ix-n">05</span><span>Casos documentados</span></a></li>
+<li><a href="#s-tres"><span class="ix-n">06</span><span>Tres dimensiones</span></a></li>
+<li><a href="#s-legal"><span class="ix-n">07</span><span>Respuestas regulatorias</span></a></li>
+<li><a href="#s-critica"><span class="ix-n">08</span><span>Reflexión crítica</span></a></li>
+<li><a href="#s-propuesta"><span class="ix-n">09</span><span>Propuesta: ocho criterios</span></a></li>
+<li><a href="#s-conclu"><span class="ix-n">10</span><span>Conclusiones</span></a></li>
+<li><a href="#historieta"><span class="ix-n"></span><span>Historieta</span></a></li>
+<li><a href="#s-refs"><span class="ix-n"></span><span>Referencias</span></a></li>
+  </ol>
+  <div class="index-foot">
+    <button class="theme-btn" type="button" id="theme-btn">Cambiar a modo oscuro</button>
+  </div>
+</nav>
 
-  <!-- 1. SPLASH -->
-  <div class="slide active">
-    <div class="slide-inner">
-      <div class="splash-slide">
-        <div class="splash-inner">
-          <div class="splash-tag">Ciencia · Tecnología · Sociedad — Bitácora</div>
-          <div class="splash-h1">LA SELECCIÓN</div>
-          <div class="splash-sub">¿Quién decide quién consigue el trabajo?</div>
-        </div>
-      </div>
-    </div>
+<div class="page">
+<main id="contenido">
+<div class="col">
+
+<header class="hero" id="top">
+  <p class="hero-kicker">Antes de que una persona lea tu hoja de vida, un algoritmo ya decidió si vale la pena leerla.</p>
+  <h1 aria-label="¿Quién decide quién consigue el trabajo?"><span aria-hidden="true"><span class="r" style="--i:0">¿Quién</span> <span class="r" style="--i:1">decide</span> <span class="r" style="--i:2">quién</span> <span class="r" style="--i:3">consigue</span> <span class="r" style="--i:4">el</span> <span class="r" style="--i:5">trabajo?</span></span></h1>
+  <p class="hero-title">Bitácora sobre <mark>inteligencia artificial en la selección laboral</mark>: sesgos, privacidad, transparencia y consecuencias sociales para quienes buscan empleo.</p>
+  <dl class="facts">
+    <div><dt>Autor</dt><dd>Mateo Rico</dd></div>
+    <div><dt>Asignatura</dt><dd>Ciencia, Tecnología y Sociedad</dd></div>
+    <div><dt>Periodo</dt><dd>2026-2</dd></div>
+    <div><dt>Postura</dt><dd>Comunitaria y crítica</dd></div>
+  </dl>
+  <div class="actions">
+    <a class="btn btn-solid" href="#s-postura">Leer la bitácora</a>
+    <a class="btn" href="#historieta">Ver la historieta</a>
+  </div>
+</header>
+
+
+
+<section class="section-block" id="s-postura">
+  <div class="s-head">
+    <span class="s-num">00</span>
+    <h2>Nota editorial: postura de esta bitácora</h2>
+  </div>
+  <p>Esta bitácora adopta de manera explícita una postura <strong>comunitaria y crítica</strong> frente al uso de la inteligencia artificial en los procesos de selección laboral. Ello no significa que se rechace la tecnología per se, sino que se cuestiona el contexto social, económico y político en el que se desarrolla y aplica. Desde el enfoque CTS, ninguna tecnología es neutra: toda herramienta porta consigo los valores, intereses y asimetrías de poder de quienes la diseñan, financian y despliegan.</p>
+  <div class="pull">
+    <p>«La tecnología no es neutral: refleja los intereses, los valores y las estructuras de poder de quienes la crean y la despliegan.»</p>
+    <cite>— Winner, Langdon. "Do Artifacts Have Politics?", Daedalus, 1980</cite>
+  </div>
+  <p>La postura comunitaria/crítica parte de la premisa de que el <strong>trabajo no es una mercancía</strong>. Las decisiones sobre quién entra, quién queda fuera y bajo qué criterios se juzga a las personas afectan directamente sus trayectorias de vida, su dignidad y sus posibilidades de participación social. Cuando un algoritmo reemplaza o condiciona estas decisiones, se convierte en un actor político que merece el mismo escrutinio que cualquier institución humana.</p>
+  <p>En consecuencia, esta bitácora privilegiará las voces de los candidatos y trabajadores sobre las de las empresas tecnológicas, pondrá en evidencia las contradicciones del discurso de la objetividad algorítmica, y propondrá criterios orientados a la justicia y la transparencia colectiva.</p>
+</section>
+
+<section class="section-block" id="s-proposito">
+  <div class="s-head">
+    <span class="s-num">01</span>
+    <h2>Propósito y pregunta de investigación</h2>
+  </div>
+  <h3>Tema</h3>
+  <p>Uso de inteligencia artificial (IA) en los procesos de selección laboral: sesgos, privacidad, transparencia y consecuencias sociales para los candidatos.</p>
+  <h3>Propósito</h3>
+  <p>Analizar críticamente el uso de la inteligencia artificial en los procesos de selección laboral, teniendo en cuenta tanto sus posibilidades tecnológicas como sus consecuencias sociales y éticas. Se busca comprender si estas herramientas contribuyen a procesos más eficientes y objetivos o si, por el contrario, generan o reproducen problemas relacionados con los sesgos, la privacidad y la transparencia, en detrimento de los derechos colectivos de quienes buscan empleo.</p>
+  <h3>Pregunta de investigación CTS</h3>
+  <div class="callout">
+    <p>¿Hasta qué punto el uso de inteligencia artificial en los procesos de selección laboral permite hacer más eficientes y objetivos los procesos de contratación, y en qué medida puede reproducir sesgos estructurales, afectar la privacidad de los candidatos y limitar la transparencia de las decisiones, agravando desigualdades sociales preexistentes?</p>
+  </div>
+  <h3>Justificación</h3>
+  <p>El mercado laboral es uno de los sistemas más sensibles de reproducción social. Decidir quién trabaja y quién no, bajo qué condiciones y en qué empresas, tiene consecuencias directas sobre la distribución de la riqueza, la movilidad social y la dignidad de las personas. La irrupción de sistemas algorítmicos de selección de candidatos transforma este proceso sin que exista aún un marco institucional claro de protección de los derechos de los candidatos, particularmente en América Latina.</p>
+  <p>Estudiar este fenómeno desde el enfoque CTS es pertinente porque permite ir más allá de la pregunta técnica —¿funciona?— para preguntarse: ¿<em>funciona para quién?</em>, ¿bajo qué criterios?, ¿con qué consecuencias?, y ¿quién asume los riesgos?</p>
+</section>
+
+<section class="section-block" id="s-marco">
+  <div class="s-head">
+    <span class="s-num">02</span>
+    <h2>Marco teórico CTS: tecnología, poder y sociedad</h2>
+  </div>
+  <h3>El enfoque CTS y por qué es necesario</h3>
+  <p>Los estudios de Ciencia, Tecnología y Sociedad (CTS) surgieron como reacción crítica a la visión triunfalista del progreso tecnológico. Frente a la idea de que la ciencia y la tecnología son fuerzas autónomas y benéficas, los estudios CTS sostienen que las tecnologías son <strong>construcciones sociales</strong>: no nacen en el vacío, sino en contextos históricos, económicos y políticos que las moldean y que, a su vez, son transformados por ellas (Bijker, Hughes y Pinch, 1987).</p>
+  <h3>La construcción social de la tecnología (SCOT)</h3>
+  <p>El enfoque SCOT, desarrollado por Bijker (1995), propone que el significado y la forma de una tecnología son el resultado de negociaciones entre distintos grupos sociales relevantes. En el caso de la IA para selección laboral, estos grupos incluyen las empresas tecnológicas que venden los sistemas, las empresas empleadoras que los adquieren, los departamentos de RRHH que los usan, y los candidatos que son evaluados por ellos. La asimetría entre estos grupos —en términos de información, poder legal y capacidad de influencia— es una de las dimensiones más importantes del análisis.</p>
+  <h3>Capitalismo de vigilancia (Zuboff, 2019)</h3>
+  <p>Shoshana Zuboff acuñó el concepto de "capitalismo de vigilancia" para describir un régimen económico en el que la materia prima es la experiencia humana, convertida en datos que se extraen, analizan y venden. Los sistemas de IA para selección laboral son uno de los mecanismos más evidentes de este capitalismo en el ámbito del trabajo: recopilan datos biométricos (expresiones faciales, patrones de voz), psicológicos (tests de personalidad, juegos cognitivos) y conductuales de millones de candidatos, sin que estos tengan control real sobre cómo se usan.</p>
+  <h3>Armas de destrucción matemática (O'Neil, 2016)</h3>
+  <p>La matemática Cathy O'Neil denominó <em>weapons of math destruction</em> a los modelos algorítmicos que cumplen tres características: operan a escala masiva, son opacos (sus criterios son difíciles de cuestionar) y <strong>dañan a las poblaciones más vulnerables</strong>. Los sistemas de IA para selección laboral reúnen con frecuencia estas tres características: se aplican a millones de candidatos simultáneamente, sus lógicas de evaluación son en su mayor parte inaccesibles, y sus efectos discriminatorios recaen de manera desproporcionada sobre mujeres, personas racializadas y personas de menor nivel socioeconómico.</p>
+  <h3>Referentes teóricos clave de esta bitácora</h3>
+  <ul class="body-list">
+    <li><strong>Langdon Winner</strong> — "Do Artifacts Have Politics?" (1980): los artefactos técnicos no son socialmente neutros; pueden encarnar relaciones de poder.</li>
+    <li><strong>Bijker, Hughes y Pinch</strong> — The Social Construction of Technological Systems (1987): la tecnología como negociación entre grupos sociales.</li>
+    <li><strong>Cathy O'Neil</strong> — Weapons of Math Destruction (2016): algoritmos como instrumentos de desigualdad a escala masiva.</li>
+    <li><strong>Shoshana Zuboff</strong> — The Age of Surveillance Capitalism (2019): extracción de la experiencia humana como materia prima.</li>
+    <li><strong>Ruha Benjamin</strong> — Race After Technology (2019): el "New Jim Code" y la codificación del racismo en sistemas digitales.</li>
+    <li><strong>Virginia Eubanks</strong> — Automating Inequality (2018): cómo los sistemas automatizados modifican comportamientos y reproducen control social.</li>
+    <li><strong>Safiya Umoja Noble</strong> — Algorithms of Oppression (2018): cómo los sistemas de búsqueda refuerzan el racismo y el sexismo.</li>
+  </ul>
+</section>
+
+<section class="section-block" id="s-arte">
+  <div class="s-head">
+    <span class="s-num">03</span>
+    <h2>Estado del arte: el mercado y sus herramientas</h2>
+  </div>
+  <h3>El boom de los sistemas algorítmicos de contratación</h3>
+  <div class="stat-row">
+    <div class="stat-tile"><span class="num">$81B</span><span class="label">Valor proyectado del mercado HR Tech en 2031 (Fortune Business Insights, 2024)</span></div>
+    <div class="stat-tile"><span class="num">85%</span><span class="label">Organizaciones en EE.UU. que usan algún tipo de IA en reclutamiento (SHRM, 2022)</span></div>
+    <div class="stat-tile"><span class="num">75%</span><span class="label">Currículos rechazados antes de que un humano los revise (Jobscan, 2023)</span></div>
+    <div class="stat-tile"><span class="num">98%</span><span class="label">Empresas del Fortune 500 que usan algún tipo de ATS (Jobscan, 2023)</span></div>
+  </div>
+  <p>Una encuesta de la Society for Human Resource Management (SHRM, 2022) reveló que el 85% de las organizaciones en Estados Unidos ya utilizaban algún tipo de tecnología de IA en sus procesos de reclutamiento o contratación. En Europa, la cifra crecía rápidamente: alrededor del 40% de las grandes empresas había adoptado al menos una herramienta algorítmica de cribado para 2023 (EuroFound, 2023).</p>
+
+  <h3>Las principales herramientas y sus mecanismos</h3>
+  <h4>Sistemas de seguimiento de candidatos (ATS)</h4>
+  <p>Los Applicant Tracking Systems (ATS) son el primer filtro algorítmico al que se enfrentan la mayoría de los candidatos. Analizan currículos de forma automatizada en busca de palabras clave, estructuras específicas y criterios predefinidos. Se estima que más del 98% de las empresas del Fortune 500 los utilizan, y que aproximadamente el <strong>75% de los currículos son rechazados antes de que un ser humano los revise</strong>. Para la mayoría de las personas que buscan empleo, la primera "entrevistadora" de sus vidas es una máquina.</p>
+  <h4>Entrevistas en video con análisis de IA (HireVue)</h4>
+  <p>Empresas como HireVue ofrecen plataformas que graban entrevistas de video en diferido y las analizan mediante algoritmos de NLP y visión computacional. El sistema evalúa factores como el tono de voz, las expresiones faciales, la elección de palabras y la coherencia de las respuestas. HireVue reportó haber evaluado más de <strong>40 millones de entrevistas</strong> en todo el mundo y trabajar con más de 700 empresas clientes.</p>
+  <h4>Evaluaciones psicométricas gamificadas (Pymetrics / Harver)</h4>
+  <p>Pymetrics utiliza juegos cognitivos inspirados en la neurociencia para evaluar rasgos como tolerancia al riesgo, atención, memoria y toma de decisiones. Sus creadores afirmaban que este enfoque eliminaba los sesgos humanos. Sin embargo, las investigaciones independientes encontraron que estos sistemas también reproducen sesgos sistémicos (Stanford HAI, 2026).</p>
+
+  <h3>La promesa de la objetividad: el discurso dominante</h3>
+  <p>El argumento más recurrente de las empresas que venden sistemas de IA para selección laboral es el de la objetividad: los algoritmos no tienen prejuicios raciales, de género o de clase. Este discurso resulta atractivo porque aborda una preocupación real: los seres humanos que entrevistan candidatos tienen sesgos documentados. Sin embargo, <strong>confunde ausencia de intención discriminatoria con ausencia de discriminación</strong>, y esa es su falla fundamental.</p>
+</section>
+
+<section class="section-block" id="s-contro">
+  <div class="s-head">
+    <span class="s-num">04</span>
+    <h2>Controversia sociotécnica: ¿objetividad o reproducción de desigualdad?</h2>
+  </div>
+  <h3>El problema de los datos de entrenamiento</h3>
+  <p>Todos los sistemas de machine learning aprenden de datos históricos. Si estos datos reflejan decisiones de contratación tomadas en un contexto histórico de discriminación —y casi inevitablemente lo hacen—, el sistema aprenderá a reproducir esas mismas decisiones discriminatorias, pero esta vez con el sello de legitimidad que se le otorga a la "objetividad" algorítmica.</p>
+  <div class="warn-box">
+    <p><strong>Dato clave:</strong> Amazon desarrolló internamente una herramienta de selección de IA entrenada con datos de contratación de los últimos 10 años (una empresa predominantemente masculina). El algoritmo aprendió que ser hombre era predictor de éxito y comenzó a penalizar candidaturas de mujeres. El proyecto fue abandonado en 2018 (MIT Technology Review, 2018).</p>
+  </div>
+  <h3>La naturaleza estructural del sesgo</h3>
+  <p>Desde la perspectiva comunitaria/crítica, es fundamental entender que el sesgo algorítmico <strong>no es un error técnico que se puede corregir ajustando el código</strong>. Es una manifestación técnica de problemas sociales estructurales. La brecha de género en el sector tecnológico no es un accidente: es el resultado de décadas de prácticas de socialización, barreras de acceso a la educación técnica, cultura organizacional excluyente y discriminación sistemática.</p>
+  <p>La investigadora Ruha Benjamin (2019), en <em>Race After Technology</em>, acuñó el concepto de "New Jim Code" para describir cómo las tecnologías digitales pueden codificar y perpetuar el racismo de maneras invisibles, precisamente porque están mediadas por la aparente objetividad de las máquinas.</p>
+  <h3>Mapeo de actores: intereses en conflicto</h3>
+  <div class="filter" role="group" aria-label="Filtrar actores por posición">
+    <button type="button" class="chip" aria-pressed="true" data-f="all">Todos</button>
+    <button type="button" class="chip" aria-pressed="false" data-f="pro">A favor de adoptar</button>
+    <button type="button" class="chip" aria-pressed="false" data-f="amb">Ambivalentes</button>
+    <button type="button" class="chip" aria-pressed="false" data-f="crit">Críticos y afectados</button>
+  </div>
+  <div class="table-wrap">
+    <table class="actor-table">
+      <thead>
+        <tr>
+          <th>Actor</th>
+          <th>Interés principal</th>
+          <th>Posición</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-p="pro"><td>Empresas tecnológicas (HireVue, Pymetrics)</td><td>Venta de software, expansión de mercado</td><td><span class="pill pill-pro">Pro-adopción</span></td></tr>
+        <tr data-p="pro"><td>Empresas empleadoras</td><td>Reducir costos de selección, escalar el proceso</td><td><span class="pill pill-pro">Pro-adopción</span></td></tr>
+        <tr data-p="amb"><td>Departamentos de RRHH</td><td>Simplificar tareas, cumplir KPIs</td><td><span class="pill pill-amb">Ambivalente</span></td></tr>
+        <tr data-p="crit"><td>Candidatos / trabajadores</td><td>Acceso justo, privacidad, dignidad, explicación</td><td><span class="pill pill-crit">Afectados</span></td></tr>
+        <tr data-p="crit"><td>Reguladores (UE, NYC, Illinois)</td><td>Protección de derechos, cumplimiento legal</td><td><span class="pill pill-crit">Pro-regulación</span></td></tr>
+        <tr data-p="crit"><td>Academia e investigadores</td><td>Comprensión, auditoría, publicación</td><td><span class="pill pill-crit">Críticos</span></td></tr>
+        <tr data-p="crit"><td>Activistas y ONGs (EPIC)</td><td>Derechos de los trabajadores, no discriminación</td><td><span class="pill pill-crit">Anti-adopción sin garantías</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Lo que resulta evidente de este mapeo es que quienes tienen el mayor interés en que estos sistemas se adopten son también quienes tienen el mayor poder económico y político para impulsar esa adopción, mientras que quienes tienen el mayor interés en cuestionarlos —los candidatos y trabajadores— son precisamente los que tienen menor capacidad de influencia.</p>
+</section>
+
+<section class="section-block" id="s-casos">
+  <div class="s-head">
+    <span class="s-num">05</span>
+    <h2>Evidencia empírica: casos documentados</h2>
+  </div>
+  <p class="lead">Doce años de casos y normas muestran el mismo patrón: primero se adopta la herramienta, después se descubre el daño y solo al final llega la regulación.</p>
+  <ol class="timeline" aria-label="Línea de tiempo de casos y regulación">
+    <li><span class="tl-year">2014</span><p>Amazon empieza a construir una IA para seleccionar hojas de vida, entrenada con diez años de contrataciones.</p></li>
+    <li><span class="tl-year">2018</span><p>Reuters revela que la herramienta penaliza a las mujeres. Amazon abandona el proyecto.</p></li>
+    <li><span class="tl-year">2019</span><p>Illinois aprueba la ley sobre entrevistas en video con IA (AIVAA). EPIC denuncia a HireVue ante la FTC.</p></li>
+    <li><span class="tl-year">2021</span><p>HireVue deja de usar el análisis facial tras la presión de organizaciones de derechos civiles.</p></li>
+    <li><span class="tl-year">2023</span><p>Nueva York empieza a aplicar la Local Law 144: auditorías anuales de sesgo obligatorias.</p></li>
+    <li><span class="tl-year">2024</span><p>La Unión Europea aprueba el AI Act y clasifica la IA de contratación como de alto riesgo. HireVue acuerda pagar 3,75 millones de dólares en Illinois.</p></li>
+    <li><span class="tl-year">2026</span><p>Stanford publica el mayor estudio sobre sesgo racial en algoritmos de contratación reales.</p></li>
+  </ol>
+
+
+  <div class="case-card">
+    <p class="case-tag">Caso 01, Estados Unidos, 2014-2018</p>
+    <h3>Amazon: el algoritmo que aprendió a discriminar mujeres</h3>
+    <p>En octubre de 2018, Reuters reveló que Amazon había desarrollado en secreto una herramienta de selección de currículos basada en IA y la había descartado al descubrir que discriminaba sistemáticamente a las candidatas mujeres. El sistema, entrenado con datos de currículos recibidos durante los diez años anteriores, aprendió que ser hombre era un predictor de contratación exitosa. Empezó a penalizar términos como "ejecutiva de mujeres", la mención de universidades de solo mujeres, e incluso ciertos verbos estadísticamente asociados con el lenguaje femenino.</p>
+    <p>Este caso es paradigmático porque proviene de una de las empresas más avanzadas técnicamente del mundo. No se trató de un error por incompetencia técnica, sino de un problema estructural: el sistema aprendió fielmente de datos que reflejaban la discriminación histórica de la empresa.</p>
+    <div class="case-verdict">El proyecto fue abandonado en 2018. La empresa nunca utilizó el sistema en decisiones de contratación finales (MIT Technology Review, 2018).</div>
   </div>
 
-  <!-- 2. PRÓLOGO -->
-  <div class="slide">
-    <div class="slide-inner">
-      <div class="panel p-yellow" style="border:4px solid var(--border);border-radius:4px;">
-        <div class="caption">Prólogo</div>
-        <div class="narr">Cada año, millones de personas buscan empleo. Hoy, antes de que un humano lea su hoja de vida... ya decidió una máquina.</div>
-        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:44px;padding:16px 0;">
-          <span>👩‍💼</span>
-          <span style="font-family:Bangers,sans-serif;font-size:30px;color:var(--sfx-1);">→→→</span>
-          <span>🤖</span>
-          <span style="font-family:Bangers,sans-serif;font-size:30px;color:var(--sfx-1);">→→→</span>
-          <span>🏢</span>
-        </div>
-        <div class="narr-w">Esto es una historia sobre poder, algoritmos y las personas que quedan atrapadas entre ambos.</div>
-      </div>
-    </div>
+  <div class="case-card">
+    <p class="case-tag">Caso 02, Estados Unidos, 2019-2024</p>
+    <h3>HireVue: análisis facial, biometría y la demanda ante la FTC</h3>
+    <p>HireVue es una de las plataformas de entrevistas en video con IA más utilizadas en el mundo (700+ clientes, 40+ millones de entrevistas evaluadas). Su sistema analiza expresiones faciales, movimientos oculares, tono de voz y elección de palabras. En diciembre de 2019, la organización EPIC presentó una demanda formal ante la FTC argumentando que las prácticas de HireVue eran injustas y engañosas: no divulgaba cómo funcionaba su sistema, recopilaba datos biométricos sin consentimiento informado real, podía discriminar a personas con discapacidades visuales o auditivas, y no existía evidencia científica sólida de que las expresiones faciales fueran predictores válidos del desempeño laboral.</p>
+    <p>En 2021, HireVue anunció que dejaría de usar el análisis facial. En 2024, llegó a un acuerdo por <strong>3,75 millones de dólares</strong> para resolver una demanda colectiva en Illinois por violación de la Ley de Privacidad de Información Biométrica (BIPA).</p>
+    <div class="case-verdict">Acuerdo de $3.75M (2024). La empresa mantuvo el análisis de voz y lenguaje (EPIC, FTC Complaint, 2019; ClassActionU, 2024).</div>
   </div>
 
-  <!-- 3. CAP 1 BANNER + Ana -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="chapter-banner ch1"><span class="ch-num">CAP. 1</span> El Currículum</div>
-      <div class="panels p12" style="gap:6px;">
-        <div class="panel">
-          <div class="caption">Ciudad, 8:47 AM</div>
-          <div class="char" style="font-size:56px;text-align:center;">👩‍🎓</div>
-          <div class="thought">Años de estudio, experiencia real... este trabajo es mío.</div>
-        </div>
-        <div class="panel">
-          <div class="caption">Mientras tanto...</div>
-          <div class="char-row">
-            <div class="char">🖥️</div>
-            <div class="speech s-villain">CURRÍCULUM RECIBIDO.<br>ANALIZANDO...<br>⬛⬛⬛⬜⬜ 60%</div>
-          </div>
-          <div class="vgap"><p>El sistema ATS (Applicant Tracking System) ya está trabajando. <span class="bold">Ana no lo sabe.</span></p></div>
-        </div>
-      </div>
-    </div>
+  <div class="case-card">
+    <p class="case-tag">Caso 03, Stanford HAI, mayo de 2026</p>
+    <h3>El mayor estudio sobre sesgo racial en IA de contratación</h3>
+    <p>En mayo de 2026, investigadores de Stanford, Chapman y Northeastern publicaron el primer estudio a gran escala sobre algoritmos de contratación en condiciones reales, <em>Algorithmic Monocultures in Hiring</em>. Analizaron más de 4 millones de postulaciones evaluadas por la herramienta de un solo proveedor, Pymetrics, en más de 150 empleadores de 11 sectores. El <strong>26% de los candidatos negros</strong> y el 15% de los asiáticos se postularon a cargos donde el sistema discriminaba a su grupo racial. Si se les hubiera recomendado a la misma tasa que al grupo más favorecido, unas 40.000 postulaciones más habrían avanzado.</p>
+    <p>El estudio mostró además un riesgo nuevo: como muchas empresas usan el mismo proveedor, quien es rechazado por una tiene más probabilidad de ser rechazado por todas. Los autores lo llaman monocultura algorítmica. El sesgo, además, solo aparece al revisar cargo por cargo; al promediar todos los resultados juntos, desaparece de la vista.</p>
+    <div class="case-verdict">El sesgo no es aleatorio: un mismo algoritmo puede dejar a una persona por fuera de muchos empleos a la vez, sin que ella lo sepa (Bommasani et al., 2026).</div>
   </div>
 
-  <!-- 4. STATS + SCOT -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="panels p3" style="gap:6px;">
-        <div class="panel">
-          <div class="data-box">
-            <div class="data-num red">75%</div>
-            <div class="data-lbl">de grandes empresas usan IA para filtrar CVs antes de que los vea un humano</div>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="data-box">
-            <div class="data-num blue">6 seg</div>
-            <div class="data-lbl">tiempo promedio que dedica un humano a leer un CV, si pasa el filtro</div>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="data-box">
-            <div class="data-num" style="color:var(--sfx-3);">250:1</div>
-            <div class="data-lbl">candidatos por vacante popular. La IA elige a quién ve el reclutador.</div>
-          </div>
-        </div>
-      </div>
-      <div class="panel" style="border:4px solid var(--border);">
-        <div class="caption c-blue">El sistema CTS dice:</div>
-        <div class="narr">Bijker, Hughes y Pinch (1987) lo llamaron <strong>Construcción Social de la Tecnología (SCOT)</strong>: los sistemas no son neutrales. Son diseñados por personas con intereses, valores y puntos ciegos. Un algoritmo de selección no es objetivo — refleja los criterios de quien lo programó.</div>
-      </div>
-    </div>
+  <h3>Discriminación de género en América Latina</h3>
+  <p>Un estudio publicado en la <em>Revista de Relaciones de Trabajo</em> (2024) documentó cómo los sistemas de filtrado de currículos utilizados por empresas operando en mercados latinoamericanos tendían a penalizar a las mujeres en sectores STEM. El periódico El Economista (España, marzo 2026) publicó bajo el título "El algoritmo elige al hombre" un reportaje de investigación que documentaba cómo los sistemas de IA utilizados en procesos de selección en el ámbito iberoamericano perpetuaban la brecha de género, con tasas de avance en el proceso sustancialmente más bajas para candidatas mujeres en roles técnicos y directivos.</p>
+</section>
+
+<section class="section-block" id="s-tres">
+  <div class="s-head">
+    <span class="s-num">06</span>
+    <h2>Las tres dimensiones de la controversia</h2>
   </div>
 
-  <!-- 5. CAP 2 BANNER + Amazon intro -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="chapter-banner ch2"><span class="ch-num">CAP. 2</span> El Caso Amazon</div>
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel p-villain">
-          <div class="caption c-red">Seattle, 2014–2018</div>
-          <div class="char char-lg" style="text-align:center;">📦</div>
-          <div class="narr-w" style="background:#8B0000;">Amazon construye una IA para seleccionar talento. La alimentan con 10 años de CVs exitosos.</div>
-        </div>
-        <div class="panel p-villain">
-          <div class="caption c-red">El problema</div>
-          <div style="font-size:14px;font-weight:700;">El 90% de los empleados contratados en esa década eran <span class="red">hombres</span>.</div>
-          <div class="speech s-villain vgap">PENALIZANDO:<br>• "Mujeres" en el CV<br>• Egresadas de universidades femeninas<br>• Palabras asociadas a género</div>
-        </div>
-      </div>
-    </div>
+  <h3>6.1 Sesgos algorítmicos: cuando la máquina discrimina</h3>
+  <p>Los sesgos en los sistemas de IA para selección pueden clasificarse según su origen:</p>
+  <ul class="body-list">
+    <li><strong>Sesgo en los datos de entrenamiento:</strong> el sistema aprende de decisiones de contratación históricamente sesgadas.</li>
+    <li><strong>Sesgo de diseño:</strong> los criterios de evaluación son definidos por personas cuyos prejuicios se codifican en el sistema.</li>
+    <li><strong>Sesgo de medición:</strong> las métricas utilizadas pueden favorecer sistemáticamente a ciertos grupos.</li>
+    <li><strong>Sesgo de agregación:</strong> un sistema entrenado en una población mayoritaria puede funcionar mal para grupos minoritarios sin que esto sea detectado en los indicadores globales.</li>
+  </ul>
+  <p>Una revisión publicada en Science Direct (2025) identificó que los principales ejes de discriminación en estos sistemas son el género, la raza/etnicidad, la edad, la discapacidad, el origen socioeconómico y el acento o idioma materno. Esta última dimensión es particularmente relevante en contextos latinoamericanos, donde los sistemas entrenados en inglés pueden evaluar de manera desfavorable a candidatos cuyo idioma de entrevista o patrones de comunicación son diferentes.</p>
+  <p>Un estudio publicado en <em>Nature</em> (Naim y Ahmad, 2023) concluyó que los sistemas de IA para selección presentan recurrentemente cuatro fallas éticas: discriminación en el filtrado, falta de transparencia en los criterios, ausencia de mecanismos de recurso para los candidatos, y concentración del poder de decisión en actores corporativos sin rendición de cuentas.</p>
+
+  <h3>6.2 Privacidad y datos personales: la candidatura como vigilancia</h3>
+  <p>El proceso de selección laboral implica la recopilación de una cantidad extraordinaria de datos personales. Cuando este proceso es mediado por IA, la recopilación se extiende a categorías que van mucho más allá de lo que un reclutador humano consideraría: patrones faciales, tono de voz, velocidad de tipeo, movimientos del ratón, respuestas a juegos psicométricos, comportamiento en redes sociales e incluso datos de geolocalización.</p>
+  <p>El GDPR (UE, 2018) establece que el tratamiento de datos personales con fines de selección laboral debe estar justificado por una base legal, que los candidatos deben ser informados de manera clara sobre qué datos se recopilan y cómo se usan, y que los candidatos tienen <strong>derecho a no ser objeto de decisiones completamente automatizadas</strong> que les afecten significativamente (artículo 22). Sin embargo, las empresas alegan que sus sistemas asisten a decisiones humanas (y por tanto no serían "completamente automatizados"), lo que vacía de contenido esa protección.</p>
+  <div class="pull">
+    <p>«El candidato no solo tiene que demostrar sus competencias: su propio cuerpo se convierte en materia prima de análisis.»</p>
+    <cite>— Parafraseando a Zuboff, S. The Age of Surveillance Capitalism, 2019</cite>
   </div>
 
-  <!-- 6. Amazon resultado + Reuters -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel" style="align-items:center;justify-content:center;">
-          <div class="sfx sx-red">¡SESGO!</div>
-          <p style="margin-top:8px;text-align:center;">La IA aprendió que "los mejores" eran hombres... porque los datos históricos decían eso. No porque fuera verdad.</p>
-        </div>
-        <div class="panel">
-          <div class="caption">Reuters, octubre 2018</div>
-          <div style="font-size:14px;font-weight:700;line-height:1.4;">"Amazon scraps secret AI recruiting tool that showed bias against women"</div>
-          <p class="vgap">Cancelaron el proyecto. Pero, ¿cuántas candidatas ya habían sido rechazadas?</p>
-        </div>
-      </div>
-      <div class="panel" style="border:4px solid var(--border);">
-        <div class="caption c-red">Cathy O'Neil — Weapons of Math Destruction (2016):</div>
-        <div class="narr">Un algoritmo dañino tiene tres características: es <strong>opaco</strong> (nadie sabe cómo decide), opera a <strong>gran escala</strong> (afecta a millones) y causa <strong>daño real</strong>. Amazon cumplía las tres. Y no fue el único.</div>
-      </div>
-    </div>
+  <h3>6.3 Transparencia y la caja negra algorítmica</h3>
+  <p>Quizás el problema más profundo desde la perspectiva de los derechos de los candidatos es la opacidad de los sistemas. La mayoría de los algoritmos de selección son cajas negras: ni los candidatos ni, en muchos casos, los propios departamentos de RRHH que los usan pueden conocer exactamente qué criterios llevaron al sistema a rechazar o aprobar una candidatura. Esta opacidad tiene tres consecuencias graves:</p>
+  <ul class="body-list">
+    <li><strong>Imposibilidad de impugnación:</strong> si un candidato sospecha que fue discriminado, no tiene manera de demostrarlo porque no conoce los criterios del sistema.</li>
+    <li><strong>Ausencia de rendición de cuentas:</strong> cuando la decisión la toma un algoritmo, la empresa puede deslindar responsabilidades argumentando que el sistema "así lo decidió".</li>
+    <li><strong>Efecto disuasorio y moldeamiento:</strong> las personas aprenden qué palabras y formatos favorece el algoritmo y comienzan a moldear sus candidaturas para satisfacer a la máquina, en lugar de comunicar auténticamente quiénes son (Eubanks, 2018).</li>
+  </ul>
+</section>
+
+<section class="section-block" id="s-legal">
+  <div class="s-head">
+    <span class="s-num">07</span>
+    <h2>Respuestas regulatorias: hacia un marco de derechos</h2>
   </div>
 
-  <!-- 7. CAP 3 BANNER + HireVue -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="chapter-banner ch3"><span class="ch-num">CAP. 3</span> La Cámara que Juzga</div>
-      <div class="panels p12" style="gap:6px;">
-        <div class="panel p-dark">
-          <div class="caption c-blue">HireVue, 2014–2024</div>
-          <div class="char char-lg" style="text-align:center;">📹</div>
-          <div style="color:#FFE033;font-family:'Bangers',sans-serif;font-size:18px;letter-spacing:.06em;text-align:center;margin-top:6px;">● GRABANDO</div>
-        </div>
-        <div class="panel">
-          <div class="caption">La propuesta</div>
-          <div class="char-row">
-            <div class="char char-sm">🤖</div>
-            <div class="speech s-villain">Analizo tus micro-expresiones, movimientos oculares, tono de voz y vocabulario. En minutos te digo si eres el candidato ideal.</div>
-          </div>
-          <p class="vgap" style="font-size:12px;">Más de 100 empresas Fortune 500 usaron esta tecnología. Millones de entrevistas evaluadas por algoritmo.</p>
-        </div>
-      </div>
-    </div>
+  <h3>El Reglamento Europeo de Inteligencia Artificial (EU AI Act, 2024)</h3>
+  <p>La UE aprobó el primer marco regulatorio integral para la inteligencia artificial del mundo. El EU AI Act clasifica los sistemas de IA según su nivel de riesgo, y sitúa explícitamente los sistemas utilizados en <strong>selección y filtrado de candidatos, evaluación del desempeño laboral y promoción de empleados</strong> en la categoría de "alto riesgo" (Anexo III, categoría 4). Las obligaciones incluyen: registrar el sistema en una base de datos europea, garantizar supervisión humana, realizar evaluaciones de conformidad, documentar los datos de entrenamiento, e informar a los candidatos sobre el uso de IA. La no conformidad puede acarrear multas de hasta 30 millones de euros o el 6% de la facturación global.</p>
+  <p>Desde la perspectiva comunitaria/crítica, el EU AI Act es un avance significativo pero insuficiente: no prohíbe la vigilancia biométrica en entornos de trabajo, no garantiza el derecho a conocer los criterios específicos de evaluación, y deja amplios márgenes de interpretación que las empresas pueden aprovechar para minimizar sus obligaciones.</p>
+
+  <h3>La Ley Local 144 de Nueva York (LL144, 2023)</h3>
+  <p>Nueva York aprobó en 2021 (con aplicación desde julio de 2023) la Local Law 144, que exige a las empresas que empleen herramientas automatizadas de decisión en el empleo (AEDT) contratar auditores independientes para analizar anualmente los posibles sesgos de sus sistemas, e informar a los candidatos sobre su uso antes de que sean evaluados. Los candidatos tienen derecho a solicitar una alternativa al proceso automatizado.</p>
+  <div class="warn-box">
+    <p><strong>Brecha de aplicación:</strong> Informes del Comptroller de Nueva York (diciembre 2025) revelaron que menos del 15% de las empresas obligadas habían publicado los audits requeridos, con metodologías muy dispares y cuestionables.</p>
   </div>
 
-  <!-- 8. HireVue consecuencias + Zuboff -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="panels p3" style="gap:6px;">
-        <div class="panel p-villain">
-          <div class="narr-w" style="background:#4A004A;font-size:12px;">Investigadores del MIT demostraron que sistemas similares fallaban más con personas de piel oscura y mujeres.</div>
-        </div>
-        <div class="panel">
-          <div class="sfx sx-blue" style="font-size:22px;">¿PSEUDO-<br>CIENCIA?</div>
-          <p style="font-size:12px;margin-top:6px;">No hay evidencia de que las micro-expresiones revelen competencias laborales. Es <span class="bold">fisiognomía digital</span>.</p>
-        </div>
-        <div class="panel p-hero">
-          <div class="caption c-blue">2021</div>
-          <div class="char" style="text-align:center;font-size:36px;">📢</div>
-          <div style="font-size:12px;font-weight:700;">HireVue abandona el análisis facial tras protestas de organizaciones de derechos civiles.</div>
-        </div>
-      </div>
-      <div class="panel" style="border:4px solid var(--border);">
-        <div class="caption">Shoshana Zuboff — La era del capitalismo de vigilancia (2019):</div>
-        <div class="narr">La experiencia humana se convierte en <strong>materia prima</strong>. Tus gestos, pausas, tono de voz en una entrevista: datos que se extraen, procesan y venden. El candidato no es el cliente — es el producto.</div>
-      </div>
-    </div>
+  <h3>La Ley de Entrevistas en Video con IA de Illinois (AIVAA, 2019)</h3>
+  <p>Illinois fue pionero con su Artificial Intelligence Video Interview Act, que exige a las empresas informar a los candidatos antes de la entrevista sobre el uso de IA, explicar cómo funciona y qué factores evalúa, obtener el consentimiento del candidato, y no compartir los videos con terceros sin consentimiento. Esta ley fue el instrumento que permitió la demanda contra HireVue que resultó en el acuerdo de 3,75 millones de dólares, demostrando que la regulación específica puede generar consecuencias legales reales.</p>
+
+  <h3>Vacíos regulatorios en América Latina</h3>
+  <p>En contraste con Europa y algunos estados de EE.UU., la regulación de la IA en selección laboral en América Latina es prácticamente inexistente. Colombia cuenta con la Ley de Protección de Datos (Ley 1581 de 2012), pero no existe ninguna norma específica sobre el uso de IA en procesos de selección. Este vacío legal deja a los candidatos latinoamericanos en una situación de especial vulnerabilidad: pueden ser evaluados, filtrados y rechazados por sistemas algorítmicos desarrollados en el hemisferio norte, entrenados con datos de poblaciones distintas, aplicados en contextos diferentes, sin ningún tipo de protección legal específica.</p>
+</section>
+
+<section class="section-block" id="s-critica">
+  <div class="s-head">
+    <span class="s-num">08</span>
+    <h2>Reflexión crítica: la IA como instrumento de reproducción del capital</h2>
   </div>
 
-  <!-- 9. CAP 4 BANNER + bias intro -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="chapter-banner ch4"><span class="ch-num">CAP. 4</span> Los Tipos de Sesgo</div>
-      <div class="panel p-yellow" style="border:4px solid var(--border);">
-        <div class="caption">El mapa del problema</div>
-        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap;">
-          <div class="char">🔍</div>
-          <div style="font-weight:700;font-size:14px;flex:1;min-width:200px;">Los sesgos no aparecen solos. Están integrados en cada capa del sistema. Ruha Benjamin (2019) los llama el <span class="red">"New Jim Code"</span>: racismo invisible codificado digitalmente.</div>
-        </div>
-        <div class="panels p2" style="gap:6px;">
-          <div class="bias-row" style="border:3px solid var(--border);border-radius:3px;padding:10px;margin:0;background:var(--panel-bg);">
-            <div class="badge" style="background:var(--sfx-1);color:#fff;border-color:var(--sfx-1);">DATOS</div>
-            <div><span class="bias-t">Sesgo histórico</span><span class="bias-d">Si históricamente contrataste a cierto perfil, el algoritmo aprende que ese perfil es "el mejor".</span></div>
-          </div>
-          <div class="bias-row" style="border:3px solid var(--border);border-radius:3px;padding:10px;margin:0;background:var(--panel-bg);">
-            <div class="badge" style="background:var(--sfx-2);color:#fff;border-color:var(--sfx-2);">DISEÑO</div>
-            <div><span class="bias-t">Sesgo de diseño</span><span class="bias-d">Las variables elegidas para evaluar reflejan los valores de quien diseña el sistema.</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
+  <h3>La eficiencia como valor supremo y sus víctimas invisibles</h3>
+  <p>El discurso dominante sobre la IA en selección laboral está organizado alrededor del concepto de eficiencia. Ninguna de las afirmaciones sobre sus beneficios es necesariamente falsa. El problema es lo que queda fuera del análisis. <em>¿Eficiente para quién?</em> Para las empresas, indudablemente. Para los candidatos, la historia es muy distinta.</p>
+  <p>El costo de ser rechazado por un algoritmo que no puede explicar sus razones, de preparar tu currículo para satisfacer a un ATS en lugar de comunicar tu experiencia auténtica, de someterte a una grabación de video analizada por una máquina sin saber qué está midiendo, es un costo que recae exclusivamente sobre el candidato. Y ese costo es especialmente pesado para quienes pertenecen a grupos ya desfavorecidos: mujeres en sectores masculinizados, personas racializadas, personas con discapacidades, personas con nombres o acentos "no estándar".</p>
+
+  <div class="pull">
+    <p>«Desde la perspectiva comunitaria/crítica, la eficiencia no puede ser el valor supremo cuando produce exclusión sistemática. Una sociedad justa debe estar dispuesta a aceptar ciertos grados de "ineficiencia" a cambio de garantizar la dignidad, el trato justo y el acceso igualitario a las oportunidades.»</p>
+    <cite>— Reflexión propia de esta bitácora</cite>
   </div>
 
-  <!-- 10. Bias mapa completo -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:6px;">
-      <div class="panels p2" style="gap:6px;">
-        <div class="bias-row" style="border:4px solid var(--border);border-radius:3px;padding:14px;margin:0;background:var(--panel-bg);display:flex;gap:10px;align-items:flex-start;">
-          <div class="badge" style="background:var(--sfx-3);color:#fff;border-color:var(--sfx-3);">MEDICIÓN</div>
-          <div><span class="bias-t">Sesgo de medición</span><span class="bias-d">Los tests estandarizados favorecen a quienes tuvieron acceso a preparación específica. La "objetividad" puede ser inequidad disfrazada.</span></div>
-        </div>
-        <div class="bias-row" style="border:4px solid var(--border);border-radius:3px;padding:14px;margin:0;background:var(--panel-bg);display:flex;gap:10px;align-items:flex-start;">
-          <div class="badge" style="background:#7A00AA;color:#fff;border-color:#7A00AA;">FEEDBACK</div>
-          <div><span class="bias-t">Sesgo de retroalimentación</span><span class="bias-d">La IA contrata un perfil → ese perfil "rinde bien" → la IA contrata más de lo mismo. Círculo vicioso.</span></div>
-        </div>
+  <h3>La algoritmización del trabajo y el debilitamiento de los derechos colectivos</h3>
+  <p>Históricamente, los trabajadores han podido organizarse colectivamente para defender sus derechos porque las decisiones sobre contratación eran tomadas por personas identificables que podían ser presionadas, negociadas o demandadas. Los sistemas algorítmicos introducen una capa de abstracción que dificulta enormemente la acción colectiva: ¿cómo se negocia con un algoritmo? ¿Cómo se demanda a una decisión automatizada? ¿Quién es el responsable cuando el sistema discrimina?</p>
+  <p>Esta dilución de la responsabilidad es, desde la perspectiva crítica, uno de los efectos más perniciosos de la algoritmización de los procesos de selección. Las empresas pueden externalizarla hacia el proveedor tecnológico, los proveedores pueden escudarse en la opacidad de sus sistemas, y los candidatos quedan sin interlocutor claro.</p>
+
+  <h3>Vigilancia y disciplinamiento: el candidato como dato</h3>
+  <p>Los sistemas de análisis de expresiones faciales, tono de voz y movimientos corporales en entrevistas de video representan una forma extrema del capitalismo de vigilancia: el candidato no solo tiene que demostrar sus competencias, sino que su propio cuerpo se convierte en materia prima de análisis. Esta vigilancia tiene un efecto disciplinador documentado por Virginia Eubanks (2018): las personas que saben que sus micro-expresiones serán analizadas no se comportan de manera natural sino que intentan gestionar su cuerpo; las que saben que sus currículos pasan por un ATS aprenden a optimizarlos con palabras clave en lugar de describir auténticamente su experiencia.</p>
+
+  <h3>¿Quién se beneficia realmente?</h3>
+  <p>Una mirada crítica a los datos revela una asimetría clara. Las empresas tecnológicas obtienen márgenes de beneficio muy elevados en un mercado de decenas de miles de millones de dólares. Las empresas empleadoras reducen costos. Los candidatos, en cambio, asumen todos los riesgos: ser evaluados de manera injusta, tener sus datos biométricos recopilados sin garantías adecuadas, no poder impugnar las decisiones, y modificar sus comportamientos para adaptarse a criterios que no conocen. Esta distribución asimétrica no es accidental: es inherente a la lógica del mercado que gobierna el desarrollo y la adopción de estas tecnologías.</p>
+</section>
+
+<section class="section-block" id="s-propuesta">
+  <div class="s-head">
+    <span class="s-num">09</span>
+    <h2>Propuesta: ocho criterios para un uso justo</h2>
+  </div>
+  <p>La pregunta no es si la tecnología puede ser útil en algún aspecto de los procesos de selección —puede serlo— sino quién controla esa tecnología, con qué finalidades, bajo qué garantías y con qué mecanismos de rendición de cuentas.</p>
+
+  <ul class="criteria-list">
+    <li>
+      <span class="crit-num">C1</span>
+      <div class="crit-body">
+        <strong>Transparencia activa</strong>
+        <p>Los candidatos deben ser informados de manera clara y comprensible sobre qué sistemas de IA se usarán, qué datos se recopilarán, durante cuánto tiempo, qué factores medirá el sistema y cómo influirán en la decisión final, y quién tiene acceso a sus datos y con qué finalidades. Esta información debe proporcionarse antes de que el candidato inicie el proceso, no en la letra pequeña de los términos y condiciones.</p>
       </div>
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel" style="align-items:center;justify-content:center;">
-          <div class="sfx sx-red" style="font-size:28px;">INVISIBLE<br>≠<br>NEUTRAL</div>
-        </div>
-        <div class="panel">
-          <div class="char-row">
-            <div class="char char-sm">👩‍🔬</div>
-            <div class="thought">Un algoritmo opaco que discrimina es más peligroso que un humano que discrimina. Al menos al humano lo puedes demandar.</div>
-          </div>
-        </div>
+    </li>
+    <li>
+      <span class="crit-num">C2</span>
+      <div class="crit-body">
+        <strong>Derecho a la explicación y al recurso</strong>
+        <p>Todo candidato que reciba una decisión negativa mediada por un sistema de IA debe tener derecho a solicitar una explicación comprensible de los criterios que llevaron a esa decisión, y a que esa explicación sea revisada por un ser humano responsable. Ningún proceso puede ser completamente automatizado.</p>
       </div>
+    </li>
+    <li>
+      <span class="crit-num">C3</span>
+      <div class="crit-body">
+        <strong>Auditorías externas e independientes</strong>
+        <p>Los sistemas de IA utilizados en selección laboral deben ser auditados regularmente por organismos independientes, con publicación obligatoria de los resultados. Las auditorías deben analizar explícitamente sus efectos diferenciados sobre grupos protegidos (género, raza/etnicidad, edad, discapacidad).</p>
+      </div>
+    </li>
+    <li>
+      <span class="crit-num">C4</span>
+      <div class="crit-body">
+        <strong>Prohibición de la vigilancia biométrica no consensuada</strong>
+        <p>La recopilación de datos biométricos sin consentimiento libre, informado y específico debe estar prohibida. Este consentimiento no puede ser condición para acceder a un proceso de selección: los candidatos deben tener alternativas que no impliquen la vigilancia biométrica.</p>
+      </div>
+    </li>
+    <li>
+      <span class="crit-num">C5</span>
+      <div class="crit-body">
+        <strong>Mínimo de datos necesarios</strong>
+        <p>Solo deben recopilarse los datos estrictamente necesarios para evaluar las competencias requeridas para el puesto. La recopilación de datos que no tienen relación directa con las tareas del empleo debe estar prohibida.</p>
+      </div>
+    </li>
+    <li>
+      <span class="crit-num">C6</span>
+      <div class="crit-body">
+        <strong>Protección reforzada para grupos vulnerables</strong>
+        <p>Los sistemas de IA deben demostrar de manera activa que no discriminan a grupos históricamente marginalizados. Esto invierte la carga de la prueba: no es el candidato quien debe demostrar que fue discriminado, sino la empresa quien debe demostrar que su sistema no discrimina.</p>
+      </div>
+    </li>
+    <li>
+      <span class="crit-num">C7</span>
+      <div class="crit-body">
+        <strong>Participación de los trabajadores en la gobernanza</strong>
+        <p>Las organizaciones de trabajadores, sindicatos y representantes de los candidatos deben participar en el diseño, la implementación y la supervisión de los sistemas de IA para selección. La gobernanza de estas tecnologías no puede ser exclusivamente corporativa.</p>
+      </div>
+    </li>
+    <li>
+      <span class="crit-num">C8</span>
+      <div class="crit-body">
+        <strong>Sanciones efectivas y proporcionales</strong>
+        <p>El incumplimiento de estas normas debe acarrear sanciones económicas suficientemente disuasorias para empresas con grandes volúmenes de negocio, así como sanciones reputacionales mediante la publicación de los incumplimientos. La ausencia de consecuencias reales es lo que hace que las normas actuales sean tan poco efectivas.</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section class="section-block" id="s-conclu">
+  <div class="s-head">
+    <span class="s-num">10</span>
+    <h2>Conclusiones</h2>
+  </div>
+  <div>
+    <div class="conclusion-item">
+      <span class="conc-marker">I</span>
+      <p><strong>La IA en selección laboral no es neutra.</strong> Los sistemas algorítmicos codifican y pueden amplificar las desigualdades estructurales preexistentes en el mercado laboral. El caso Amazon, los hallazgos del estudio de Stanford (2026) y la evidencia acumulada en múltiples investigaciones académicas demuestran que el sesgo algorítmico es un problema real, sistemático y difícil de corregir sin abordar sus causas estructurales.</p>
+    </div>
+    <div class="conclusion-item">
+      <span class="conc-marker">II</span>
+      <p><strong>La distribución de beneficios y riesgos es profundamente asimétrica.</strong> Las empresas tecnológicas y empleadoras obtienen ganancias económicas y eficiencia operativa. Los candidatos asumen todos los riesgos: discriminación potencial, vigilancia de sus datos más sensibles, opacidad de los criterios e imposibilidad de impugnar las decisiones.</p>
+    </div>
+    <div class="conclusion-item">
+      <span class="conc-marker">III</span>
+      <p><strong>Las respuestas regulatorias son insuficientes.</strong> El EU AI Act, la LL144 de Nueva York y la AIVAA de Illinois representan avances importantes, pero su efectividad real es limitada. En América Latina, el vacío regulatorio es casi total.</p>
+    </div>
+    <div class="conclusion-item">
+      <span class="conc-marker">IV</span>
+      <p><strong>La respuesta no puede ser solo técnica.</strong> Mejorar los algoritmos es necesario pero insuficiente. El problema es político y estructural: requiere marcos regulatorios vinculantes, mecanismos de rendición de cuentas, participación de los trabajadores y una inversión del sentido de la eficiencia.</p>
+    </div>
+    <div class="conclusion-item">
+      <span class="conc-marker">V</span>
+      <p><strong>La tecnología no debe ser el amo del proceso.</strong> Los sistemas de IA pueden ser herramientas útiles en algunos aspectos del proceso de selección, pero nunca deben reemplazar la responsabilidad humana y la obligación de trato digno hacia los candidatos.</p>
     </div>
   </div>
-
-  <!-- 11. CAP 5 BANNER + reguladores -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:8px;">
-      <div class="chapter-banner ch5"><span class="ch-num">CAP. 5</span> El Contraataque</div>
-      <div class="panel p-hero" style="border:4px solid var(--border);">
-        <div class="caption c-blue">Los reguladores entran en escena</div>
-        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
-          <div class="char char-lg">⚖️</div>
-          <div class="speech" style="max-width:100%;">¡Basta! Las herramientas de IA en contratación son <strong>alto riesgo</strong>. Deben auditarse, explicarse y controlarse.</div>
-        </div>
-      </div>
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel">
-          <div class="law-card">
-            <div class="law-h" style="background:var(--sfx-2);">🇪🇺 EU AI ACT — 2024</div>
-            <div class="law-b"><strong>Las IA de contratación son "alto riesgo".</strong><br>Requieren: documentación técnica, auditorías, supervisión humana, transparencia y derecho a impugnar decisiones.</div>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="law-card">
-            <div class="law-h" style="background:#C05000;">🗽 NYC Local Law 144 — 2023</div>
-            <div class="law-b"><strong>Primera ley del mundo en exigir auditorías externas anuales</strong> de sesgo para herramientas de contratación automatizadas. Multas hasta $1,500/día.</div>
-          </div>
-        </div>
-      </div>
-    </div>
+  <div class="callout" style="margin-top:2rem">
+    <p>«Una sociedad que permite que las oportunidades laborales de sus ciudadanos sean decididas por algoritmos opacos, sin garantías de equidad y sin mecanismos de recurso, ha optado por la eficiencia del mercado sobre la justicia social. Esa no es una decisión técnica: es una decisión política que merece debate público.»</p>
+    <cite>— Reflexión final de esta bitácora</cite>
   </div>
+</section>
 
-  <!-- 12. Más leyes + LATAM -->
-  <div class="slide">
-    <div class="slide-inner" style="display:flex;flex-direction:column;gap:6px;">
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel">
-          <div class="law-card">
-            <div class="law-h" style="background:#7A3800;">🌽 Illinois AIVAA — 2019</div>
-            <div class="law-b">Primera ley sobre entrevistas de video con IA. <strong>Prohíbe analizar video sin consentimiento explícito</strong> y exige explicar cómo funciona el sistema.</div>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="law-card">
-            <div class="law-h" style="background:#1A5A1A;">🇪🇺 GDPR — Artículo 22</div>
-            <div class="law-b"><strong>Derecho a no ser objeto de decisiones automatizadas</strong> que produzcan efectos jurídicos significativos. El candidato puede exigir revisión humana.</div>
-          </div>
-        </div>
-      </div>
-      <div class="panels p2" style="gap:6px;">
-        <div class="panel p-yellow">
-          <div class="sfx sx-yellow" style="font-size:22px;">¿Y en<br>Latinoamérica?</div>
-        </div>
-        <div class="panel">
-          <div class="narr">Sin regulación específica. La CEPAL (2024) advierte: la brecha digital amplifica el impacto negativo. Quien no tiene acceso a tecnología ni recursos legales queda doblemente excluido.</div>
-          <div class="char" style="margin-top:8px;">🌎</div>
-        </div>
-      </div>
-    </div>
+
+<section class="section-block" id="historieta">
+  <div class="s-head">
+    <span class="s-num">Anexo</span>
+    <h2>La Selección: la bitácora en historieta</h2>
   </div>
-
-  <!-- 13. Conclusiones -->
-  <div class="slide">
-    <div class="slide-inner">
-      <div class="panel p-green" style="border:4px solid var(--border);">
-        <div class="caption c-green">Lo que necesitamos — postura comunitaria/crítica</div>
-        <div class="char-row" style="margin-bottom:12px;">
-          <div class="char">✊</div>
-          <div class="speech" style="max-width:100%;">La tecnología debe servir a la gente, no al revés. No se trata de rechazar la IA — se trata de controlarla.</div>
-        </div>
-        <div>
-          <div class="conc-row"><div class="conc-n">1</div><div><div class="conc-t">Auditorías independientes obligatorias</div><div class="conc-s">No puede haber algoritmos de contratación sin revisión externa de sesgos. Modelo NYC Local Law 144.</div></div></div>
-          <div class="conc-row"><div class="conc-n">2</div><div><div class="conc-t">Transparencia con los candidatos</div><div class="conc-s">El candidato tiene derecho a saber si una IA participó en su evaluación y con qué criterios.</div></div></div>
-          <div class="conc-row"><div class="conc-n">3</div><div><div class="conc-t">Siempre revisión humana</div><div class="conc-s">La IA puede asistir, nunca decidir sola. Una persona debe revisar los rechazos automatizados.</div></div></div>
-
-        </div>
-      </div>
-    </div>
+  <p>La misma investigación, contada en 14 páginas de cómic. Ana envía su hoja de vida a las 8:47 de la mañana y, antes de que una persona la lea, un sistema ATS ya decidió. A partir de ahí aparecen el caso Amazon, la cámara de HireVue, los tipos de sesgo y la respuesta de los reguladores.</p>
+  <div class="comic-frame">
+    <iframe src="historieta.html" title="Historieta «La Selección»" loading="lazy"></iframe>
   </div>
+  <p class="comic-actions"><a class="btn" href="historieta.html">Abrir la historieta en pantalla completa</a><span>Avanza con los botones Atrás y Siguiente o con las flechas del teclado.</span></p>
+</section>
 
-  <!-- 14. FIN -->
-  <div class="slide">
-    <div class="slide-inner">
-      <div class="end-panel">
-        <div class="end-inner">
-          <div class="end-title">FIN</div>
-          <div class="end-emoji">🤖 ⚖️ ✊</div>
-          <div class="end-credits">
-            Bitácora CTS · IA en Selección Laboral · Mateo Rico · 2026<br>
-            Fuentes: O'Neil (2016) · Benjamin (2019) · Zuboff (2019) · Eubanks (2018)<br>
-            Reuters (2018) · MIT Tech Review (2021) · EU AI Act (2024) · NYC Local Law 144 (2023)
-          </div>
-        </div>
-      </div>
-    </div>
+<section class="section-block ref-section" id="s-refs">
+  <div class="s-head">
+    <span class="s-num">Fuentes</span>
+    <h2>Referencias bibliográficas</h2>
   </div>
+  <h4>Libros y capítulos de libro</h4>
+  <ul class="ref-list">
+    <li>Benjamin, R. (2019). <em>Race After Technology: Abolitionist Tools for the New Jim Code.</em> Polity Press.</li>
+    <li>Bijker, W., Hughes, T. y Pinch, T. (Eds.) (1987). <em>The Social Construction of Technological Systems.</em> MIT Press.</li>
+    <li>Braverman, H. (1974). <em>Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century.</em> Monthly Review Press.</li>
+    <li>Eubanks, V. (2018). <em>Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor.</em> St. Martin's Press.</li>
+    <li>Noble, S. U. (2018). <em>Algorithms of Oppression: How Search Engines Reinforce Racism.</em> NYU Press.</li>
+    <li>O'Neil, C. (2016). <em>Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy.</em> Crown Publishers.</li>
+    <li>Winner, L. (1980). "Do Artifacts Have Politics?". <em>Daedalus,</em> 109(1), 121-136.</li>
+    <li>Zuboff, S. (2019). <em>The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power.</em> PublicAffairs.</li>
+  </ul>
+  <h4>Artículos académicos</h4>
+  <ul class="ref-list">
+    <li>Köchling, A. y Wehner, M. C. (2020). Discriminated by an algorithm: a systematic review of discrimination and fairness by algorithmic decision-making in the context of HR recruitment. <em>Business Research,</em> 13(3), 795-848.</li>
+    <li>Lousada Arochena, J. F. (2024). Inteligencia artificial y sesgos discriminatorios: ¿es necesario un nuevo concepto de discriminación algorítmica?. <em>Revista de Derecho Político,</em> 111, 17-48. <a href="https://www.cepc.gob.es/sites/default/files/2024-12/40676igd1104lousada-arochena.html" target="_blank" rel="noopener">cepc.gob.es</a></li>
+    <li>Naim, U. y Ahmad, N. (2023). Ethics and discrimination in artificial intelligence-enabled recruitment practices. <em>Humanities and Social Sciences Communications,</em> 10, 567. <a href="https://www.nature.com/articles/s41599-023-02079-x" target="_blank" rel="noopener">nature.com</a></li>
+    <li>Sheard, J. (2025). Algorithm-facilitated discrimination: a socio-legal study of the use by employers of artificial intelligence hiring systems. <em>Journal of Law and Society,</em> 52(1), 103-135. <a href="https://onlinelibrary.wiley.com/doi/10.1111/jols.12535" target="_blank" rel="noopener">wiley.com</a></li>
+    <li>ScienceDirect (2025). Bias in AI-driven HRM systems: Investigating discrimination risks embedded in AI recruitment tools and HR analytics. <a href="https://www.sciencedirect.com/science/article/pii/S2590291125008113" target="_blank" rel="noopener">sciencedirect.com</a></li>
+    <li>Bommasani, R., Bana, S. H., Creel, K. A., Jurafsky, D. y Liang, P. (2026). <em>Algorithmic Monocultures in Hiring.</em> ACM Conference on Fairness, Accountability, and Transparency (FAccT).</li>
+    <li>Stanford HAI (2026). AI Hiring Tools Can Yield Racial Bias and Systemic Rejection. <a href="https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection" target="_blank" rel="noopener">hai.stanford.edu</a></li>
+    <li>Lousada Arochena et al. (2024). Discriminación algorítmica por razón de género en el proceso de selección de personal. <em>Revista de Relaciones de Trabajo.</em> <a href="https://revista.laborum.es/index.php/revreltra/article/view/1123" target="_blank" rel="noopener">laborum.es</a></li>
+  </ul>
+  <h4>Documentos legales y regulatorios</h4>
+  <ul class="ref-list">
+    <li>Comisión Europea (2024). Reglamento (UE) 2024/1689 — Reglamento de Inteligencia Artificial (EU AI Act). <em>Diario Oficial de la Unión Europea.</em></li>
+    <li>EPIC (2019). In the Matter of HireVue, Inc. Complaint and Request for Investigation. Federal Trade Commission. <a href="https://epic.org/documents/in-re-hirevue/" target="_blank" rel="noopener">epic.org</a></li>
+    <li>Illinois General Assembly (2019). Artificial Intelligence Video Interview Act (AIVAA), 820 ILCS 42.</li>
+    <li>New York City Council (2021). Local Law 144 of 2021 relating to automated employment decision tools. City of New York.</li>
+  </ul>
+  <h4>Prensa y fuentes periodísticas</h4>
+  <ul class="ref-list">
+    <li>Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. <em>Reuters.</em></li>
+    <li>El Economista (2026, marzo). El algoritmo elige al hombre: la IA en la selección de personal perpetúa la brecha de género. <a href="https://www.eleconomista.es/economia/noticias/13804520/03/26/el-algoritmo-elige-al-hombre-la-ia-en-la-seleccion-de-personal-perpetua-la-brecha-de-genero-en-el-empleo.html" target="_blank" rel="noopener">eleconomista.es</a></li>
+    <li>Fortune (2026). AI hiring algorithm racial disparities: over 25% of Black applicants tainted by bias. <a href="https://fortune.com/2026/05/26/ai-hiring-algorithm-racial-disparities-pymetrics-stanford-study/" target="_blank" rel="noopener">fortune.com</a></li>
+    <li>MIT Technology Review (2018). Amazon ditched AI recruitment software because it was biased against women. <a href="https://www.technologyreview.com/2018/10/10/139858/amazon-ditched-ai-recruitment-software-because-it-was-biased-against-women/" target="_blank" rel="noopener">technologyreview.com</a></li>
+    <li>Seattle Times (2019). Rights group files federal complaint against HireVue. <a href="https://www.seattletimes.com/business/rights-group-files-federal-complaint-against-ai-hiring-firm-hirevue-citing-unfair-and-deceptive-practices/" target="_blank" rel="noopener">seattletimes.com</a></li>
+  </ul>
+</section>
 
+
+
+<footer class="site-foot">
+  <p><strong>Bitácora CTS: inteligencia artificial en la selección laboral</strong></p>
+  <p>Mateo Rico. Ciencia, Tecnología y Sociedad, periodo 2026-2.</p>
+</footer>
+
+</div>
+</main>
 </div>
 
 <script>
-const slides = document.querySelectorAll('.slide');
-const counter = document.getElementById('slide-counter');
-const prevBtn = document.getElementById('prev-btn');
-const nextBtn = document.getElementById('next-btn');
-const bar = document.getElementById('progress-bar');
-const total = slides.length;
-let cur = 0;
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme-btn');
+  function current(){var t=root.getAttribute('data-theme');if(t)return t;return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  function syncComic(t){var f=document.querySelector('.comic-frame iframe');if(!f)return;try{f.contentDocument.documentElement.setAttribute('data-theme',t);}catch(e){}}
+  function label(){var t=current();btn.textContent=t==='dark'?'Cambiar a modo claro':'Cambiar a modo oscuro';syncComic(t);}
+  btn.addEventListener('click',function(){var t=current()==='dark'?'light':'dark';root.setAttribute('data-theme',t);try{localStorage.setItem('cts-theme',t);}catch(e){}label();});
+  var comic=document.querySelector('.comic-frame iframe');if(comic)comic.addEventListener('load',function(){if(root.getAttribute('data-theme'))syncComic(current());});
+  label();
 
-function update() {
-  counter.textContent = `${cur + 1} / ${total}`;
-  prevBtn.disabled = cur === 0;
-  nextBtn.disabled = cur === total - 1;
-  bar.style.transform = `scaleX(${(cur + 1) / total})`;
-}
+  // Índice en móvil
+  var nav=document.getElementById('indice'), menu=document.querySelector('.menu-btn');
+  function close(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}
+  menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o?'true':'false');if(o)nav.querySelector('ol a').focus();});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')&&matchMedia('(max-width:1023px)').matches)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){close();menu.focus();}});
+  document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))close();});
 
-function go(dir) {
-  const next = cur + dir;
-  if (next < 0 || next >= total) return;
-  slides[cur].classList.remove('active');
-  slides[cur].classList.add('exit');
-  setTimeout(() => slides[cur].classList.remove('exit'), 300);
-  cur = next;
-  slides[cur].classList.add('active');
-  slides[cur].scrollTop = 0;
-  update();
-}
+  // Progreso de lectura
+  var bars=document.querySelectorAll('.meter span'), lab=document.getElementById('meter-label'), ticking=false;
+  function progress(){var h=document.documentElement.scrollHeight-innerHeight;var p=h>0?Math.min(1,Math.max(0,scrollY/h)):0;
+    bars.forEach(function(b){b.style.transform='scaleX('+p+')';});lab.textContent='Leído: '+Math.round(p*100)+'%';ticking=false;}
+  addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(progress);ticking=true;}},{passive:true});
+  addEventListener('resize',progress);progress();
 
-// Keyboard
-document.addEventListener('keydown', e => {
-  if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') { e.preventDefault(); go(1); }
-  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); go(-1); }
-  if (e.key === 'f' || e.key === 'F') toggleFS();
-});
+  // Sección activa
+  var links={};nav.querySelectorAll('ol a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+  var obs=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){
+    Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
+    var a=links[en.target.id];if(a)a.setAttribute('aria-current','true');}});},{rootMargin:'-30% 0px -60% 0px'});
+  document.querySelectorAll('.section-block').forEach(function(s){obs.observe(s);});
 
-// Touch swipe
-let tx = 0;
-document.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
-document.addEventListener('touchend', e => {
-  const dx = e.changedTouches[0].clientX - tx;
-  if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
-}, { passive: true });
-
-// Fullscreen
-function toggleFS() {
-  if (!document.fullscreenElement) {
-    document.documentElement.requestFullscreen().catch(() => {});
-  } else {
-    document.exitFullscreen().catch(() => {});
-  }
-}
-
-update();
+  // Filtro de actores
+  var chips=document.querySelectorAll('.filter .chip'), rows=document.querySelectorAll('.actor-table tbody tr');
+  chips.forEach(function(c){c.addEventListener('click',function(){var f=c.dataset.f;
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+    rows.forEach(function(r){r.classList.toggle('dim',f!=='all'&&r.dataset.p!==f);});});});
+})();
 </script>
-
-</body></html>
+</body>
+</html>
